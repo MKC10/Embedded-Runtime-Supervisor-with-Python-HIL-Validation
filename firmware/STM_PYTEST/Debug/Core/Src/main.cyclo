@@ -1,0 +1,14 @@
+../Core/Src/main.c:118:6:uart_print	1
+../Core/Src/main.c:124:13:state_to_string	5
+../Core/Src/main.c:137:13:fault_to_string	6
+../Core/Src/main.c:151:6:set_pwm_output	3
+../Core/Src/main.c:169:6:enter_fault	1
+../Core/Src/main.c:184:6:clear_faults	1
+../Core/Src/main.c:203:6:runtime_tasks_update	6
+../Core/Src/main.c:229:6:supervisor_check	4
+../Core/Src/main.c:252:6:process_command	23
+../Core/Src/main.c:424:5:main	6
+../Core/Src/main.c:520:6:SystemClock_Config	3
+../Core/Src/main.c:568:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:601:13:MX_GPIO_Init	1
+../Core/Src/main.c:643:6:Error_Handler	1
